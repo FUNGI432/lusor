@@ -9,9 +9,13 @@ held upright, with Spotify 9.2.10 in English and the tree read over plain `adb`.
 Rows can be on screen and still be blank in the tree. A blank row has bounds but
 no text, so never report "no results" from the tree alone.
 
-- Blank in every check: the Search tab, search results and the mini player.
-  Take a screenshot and tap the row's title by position. Keep clear of the plus
-  icon at the right edge, because it saves the item to the library.
+If the current tree has exactly one readable match for what you want, use it.
+Otherwise take a fresh screenshot and tap the title by position. If the title or
+control isn't clear there either, stop and say so.
+
+- The Search tab, search results and the mini player were blank in the checks.
+  Other setups may differ. When you tap a result by position, keep clear of the
+  plus icon at the right edge, because it saves the item to the library.
 - Album tracks can go blank after a long scroll. A scroll coasts further than you
   ask, so request 0.3 of the screen at most. If titles are missing, scroll back a
   little and read again.
@@ -28,12 +32,13 @@ only if the task allows it.
 1. Open the results directly: `https://open.spotify.com/search/<query>`, with
    spaces written as `%20`. Leave filters out of the link. Adding `/albums`
    searches for the word "albums".
-2. Wait about 3 seconds, because the page is blank while it loads. Then take a
-   screenshot. Each row shows its type and artist, such as "Song • Eagles".
+2. Wait about 3 seconds, because the page is blank while it loads. Then read the
+   tree, or take a screenshot if the rows have no text. Each row shows its type
+   and artist, such as "Song • Eagles".
    Match the title, version, type and artist. Tribute bands and remasters sit
    next to the original.
-3. To narrow the list, tap a filter by its text, such as Songs or Albums. Their
-   order changes with the query.
+3. To narrow the list, tap a filter such as Songs or Albums, by its text if the
+   tree shows it. Their order changes with the query.
 
 If you use the search field instead, check that it is focused before you type.
 Enter with nothing focused opened the person's profile page.
