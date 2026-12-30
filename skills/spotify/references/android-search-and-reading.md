@@ -2,21 +2,26 @@
 
 Read this on Android before you search, play a particular version of a song, or
 report from an album, artist or podcast page. Checked signed in on a real phone,
-held upright, with Spotify 9.2.10 in English.
+held upright, with Spotify 9.2.10 in English and the tree read over plain `adb`.
 
 ## What the screen tree leaves out
 
 Rows can be on screen and still be blank in the tree. A blank row has bounds but
 no text, so never report "no results" from the tree alone.
 
-- Always blank: the Search tab, search results and the mini player. Take a
-  screenshot and tap the row's title by position. Keep clear of the plus icon at
-  the right edge, because it saves the item to the library.
+- Blank in every check: the Search tab, search results and the mini player.
+  Take a screenshot and tap the row's title by position. Keep clear of the plus
+  icon at the right edge, because it saves the item to the library.
 - Album tracks can go blank after a long scroll. A scroll coasts further than you
   ask, so request 0.3 of the screen at most. If titles are missing, scroll back a
   little and read again.
 - Podcast pages, the Releases page and the paused full player read well. Use the
   tree there.
+
+While anything plays, even music the person started before the task, the screen
+keeps moving. Reading the tree or tapping by text can then stall for about
+25 seconds and fail. Don't retry. Use screenshots and tap by position, and pause
+only if the task allows it.
 
 ## Search
 
@@ -69,9 +74,6 @@ A show the person has played opens at the episode they stopped at, even with
 ## Play one version and check it
 
 Playing replaces what the person had paused, so play only when the task asks.
-
-While a song plays the screen keeps moving, so reading the tree can stall for
-about 25 seconds and then fail. Use screenshots until it is paused.
 
 1. Tap the matching song row in the search results. It starts at once.
 2. Take a screenshot. The mini player shows the title, the artist and a pause
